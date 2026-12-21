@@ -1,18 +1,7 @@
 # Support
 
-## Supporting material
+For bugs and feature requests, open an issue in this repository and include the affected tool, server version, relevant configuration (with secrets removed), and steps to reproduce.
 
-- [How to guide](./docs/HOWTO.md)
-- [Troubleshooting](./docs/TROUBLESHOOTING.md)
+For security-sensitive reports, do not use a public issue. Use the private vulnerability reporting option on this repository's GitHub Security page when available.
 
-## Security Related
-
-For any Security concerns or Issues, please refer to [SECURITY.md](./SECURITY.md) on properly raising them.
-
-## How to file issues and get help
-
-This project uses GitHub Issues to track bugs and feature requests. Please refer to those guidelines to fill them: [CONTRIBUTING.md](./CONTRIBUTING.md)
-
-## Microsoft Support Policy
-
-Support for the azure-devops-mcp is limited to the resources listed above.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and validation instructions.

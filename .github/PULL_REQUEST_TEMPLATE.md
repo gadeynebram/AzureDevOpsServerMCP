@@ -1,21 +1,17 @@
-_Replace_ by description of the work done
+## Summary
 
-## GitHub issue number
+Describe the change and its motivation.
 
-## **Associated Risks**
+## Risks
 
-_Replace_ by possible risks this pull request can bring you might have thought of
+Describe relevant risks or write `None known`.
 
-## ✅ **PR Checklist**
+## Validation
 
-- [ ] **I have read the [contribution guidelines](https://github.com/microsoft/azure-devops-mcp/blob/main/CONTRIBUTING.md)**
-- [ ] **I have read the [code of conduct guidelines](https://github.com/microsoft/azure-devops-mcp/blob/main/CODE_OF_CONDUCT.md)**
-- [ ] Title of the pull request is clear and informative.
-- [ ] 👌 Code hygiene
-- [ ] 🔭 Telemetry added, updated, or N/A
-- [ ] 📄 Documentation added, updated, or N/A
-- [ ] 🛡️ Automated tests added, or N/A
+List the exact build/test commands you ran and their results. If validation was not run, explain why.
 
-## 🧪 **How did you test it?**
+## Checklist
 
-_Replace_ with use cases tested and models used
+- [ ] Tests added or updated where appropriate.
+- [ ] Documentation updated where needed.
+- [ ] No secrets or credentials included.

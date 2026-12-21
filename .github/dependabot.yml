@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "nuget"
-    directory: "/dotnet"
+    directory: "/"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 10
@@ -30,7 +30,7 @@ updates:
       test:
         patterns:
           - "Microsoft.NET.Test.Sdk"
-          - "xunit.*"
+          - "MSTest.*"
           - "coverlet"
           - "coverlet.*"
     cooldown:
