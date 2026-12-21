@@ -7,6 +7,13 @@ updates:
     open-pull-requests-limit: 10
     commit-message:
       prefix: "[dependencies]"
+    ignore:
+      - dependency-name: "Microsoft.AspNetCore.*"
+        versions: ["< 10.0.0", ">= 10.1.0-0"]
+      - dependency-name: "Microsoft.Extensions.*"
+        versions: ["< 10.0.0", ">= 10.1.0-0"]
+      - dependency-name: "System.*"
+        versions: ["< 10.0.0", ">= 10.1.0-0"]
     groups:
       MCP:
         patterns:
